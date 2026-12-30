@@ -1,0 +1,58 @@
+{
+  "name": "dsh-github-prs",
+  "version": "0.1.0",
+  "description": "Track your GitHub pull requests in DSH: grouped by repository with status, CI, auto-review verdict and score, and full comment threads.",
+  "type": "module",
+  "scripts": {
+    "check": "node --check index.js && node --check client.js && node --check lib/github.js && node --check tests/host-harness.mjs && node --check tests/github.test.mjs && node --check tests/client-static.mjs && node --check tests/live-smoke.mjs",
+    "test": "node --test tests/github.test.mjs && node tests/host-harness.mjs && node tests/client-static.mjs",
+    "test:live": "node tests/live-smoke.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "CONTRACT.md",
+    "icon.svg",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": "^0.4.0-rc.2"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "github",
+    "pull-requests",
+    "code-review"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "icon": "./icon.svg",
+  "license": "MIT"
+}

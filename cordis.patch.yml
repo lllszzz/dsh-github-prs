@@ -1,0 +1,17 @@
+# dsh-github-prs bundle: "My pull requests" panel and read-only agent tools.
+#
+# `login` is the GitHub account whose authored pull requests are tracked.
+# Leave it empty to follow the token owner. The Host discovers the token from
+# GH_TOKEN / GITHUB_TOKEN, ~/.config/gh/hosts.yml, or ~/.git-credentials; the
+# token is never stored here. The last successful list/detail payloads are
+# cached at ~/.cache/dsh-github-prs/snapshot.json so opening the page is
+# instant; override with `snapshotFile` if needed.
+- insert:
+    - id: github-prs
+      name: 'dsh-github-prs'
+      config:
+        login: ''
+        maxPullRequests: 100
+        refreshMs: 300000
+        requestTimeoutMs: 45000
+        cacheTtlMs: 15000

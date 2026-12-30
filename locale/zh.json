@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "我的 PR",
+    "description": "在 DSH 中集中查看你作为作者的 GitHub PR。PR 按目标仓库分组，标注 ready / draft / merged / closed；同时显示 CI 是否通过，以及自动审查是否有 blocking、分数与轮次。点开某个 PR 可查看描述、CI 检查项、自动审查结果、完整讨论和行内评审线程，包括真人的回复。Agent 可通过 github_pr_list / github_pr_read 工具读取同样的数据。插件只读访问 GitHub，不会评论、批准、关闭或合并 PR。需要本机有可用的 GitHub 凭据（GH_TOKEN / GITHUB_TOKEN、gh 登录或 ~/.git-credentials），凭据只在 Host 端读取。",
+    "detail": "docs/DETAIL.md"
+  }
+}

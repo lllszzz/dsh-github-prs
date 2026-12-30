@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dgp-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C5CFC" />
+      <stop offset="1" stop-color="#3C5FD8" />
+    </linearGradient>
+    <linearGradient id="dgp-merge" x1="22" y1="18" x2="48" y2="46" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" />
+      <stop offset="1" stop-color="#D9E4FF" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="15" fill="url(#dgp-bg)" />
+  <path d="M22 23V41" stroke="url(#dgp-merge)" stroke-width="4" stroke-linecap="round" />
+  <path d="M42 22.5V28C42 32 39 34 35 34H31" stroke="#BFD0FF" stroke-width="4" stroke-linecap="round" />
+  <circle cx="22" cy="18" r="4.2" fill="#FFFFFF" />
+  <circle cx="22" cy="46" r="4.2" fill="#FFFFFF" />
+  <circle cx="42" cy="18" r="4.2" fill="#BFD0FF" />
+  <path d="M35.5 43.2l3.4 3.7 6.8-7.8" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

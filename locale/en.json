@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "My pull requests",
+    "description": "Track your authored GitHub pull requests in DSH. Pull requests are grouped by target repository and labelled ready, draft, merged, or closed, with CI pass/fail and the auto-review blocking verdict, score, and round. Open a pull request to read its description, CI checks, auto-review rounds, full discussion, and inline review threads including human replies. The agent can read the same data through github_pr_list / github_pr_read tools. The plugin only reads from GitHub: it never comments, approves, closes, or merges. Requires a GitHub token available on this machine (GH_TOKEN / GITHUB_TOKEN, gh login, or ~/.git-credentials); the token is read on the Host only.",
+    "detail": "docs/DETAIL.md"
+  }
+}
